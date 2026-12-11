@@ -138,6 +138,20 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 ---
 
+## 📈 Proof of work
+
+**28,495 contributions** on GitHub since December 2017, including sustained daily commits to the private `gaiangroup` organisation where the platform described above is built. The code is private, so this is the public record of the work.
+
+<div align="center">
+
+<img src="assets/contributions-gaiangroup.png" alt="GitHub contribution graph showing a year of daily commits, with contributions to the gaiangroup organisation" width="92%" />
+
+<sub>Contribution graph from my GitHub profile, including private organisation work (@gaiangroup).</sub>
+
+</div>
+
+---
+
 ## 🏆 Achievements and education
 
 | | |
