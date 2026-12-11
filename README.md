@@ -70,16 +70,52 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 [![Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)](https://flink.apache.org)
 [![Hudi](https://img.shields.io/badge/Apache%20Hudi-1E88E5?style=for-the-badge)](https://hudi.apache.org)
+[![Hadoop](https://img.shields.io/badge/Hadoop%20%7C%20S3A-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)](https://hadoop.apache.org)
 [![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://spark.apache.org)
 [![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)](https://min.io)
 
-**Platform and delivery**
+**Messaging and eventing**
 
-![Platform](https://skillicons.dev/icons?i=docker,kubernetes,maven,jenkins,githubactions,grafana,git,linux&theme=dark)
+[![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org)
+[![Outbox](https://img.shields.io/badge/Transactional%20Outbox-0ea5e9?style=for-the-badge)](https://github.com/1InfinityDoesExist)
+[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com)
+[![ZooKeeper](https://img.shields.io/badge/ZooKeeper-3E6E93?style=for-the-badge)](https://zookeeper.apache.org)
+
+**Spring ecosystem and libraries**
+
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io)
+[![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/projects/spring-cloud)
+[![Resilience4j](https://img.shields.io/badge/Resilience4j-0ea5e9?style=for-the-badge)](https://resilience4j.readme.io)
+[![Quartz](https://img.shields.io/badge/Quartz%20%2B%20ShedLock-4B5563?style=for-the-badge)](https://www.quartz-scheduler.org)
+[![Caffeine](https://img.shields.io/badge/Caffeine%20cache-8B5CF6?style=for-the-badge)](https://github.com/ben-manes/caffeine)
+[![Apache Jena](https://img.shields.io/badge/Apache%20Jena%20RDF-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://jena.apache.org)
+[![Parquet](https://img.shields.io/badge/Parquet%20%7C%20ORC%20%7C%20Avro-0F766E?style=for-the-badge)](https://parquet.apache.org)
+
+**Security and identity**
 
 [![Vault](https://img.shields.io/badge/HashiCorp%20Vault-000000?style=for-the-badge&logo=vault&logoColor=white)](https://www.vaultproject.io)
+[![JWT](https://img.shields.io/badge/JWT%20%7C%20Nimbus%20JOSE-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)](https://connect2id.com/products/nimbus-jose-jwt)
+[![Tenant isolation](https://img.shields.io/badge/Multi--tenant%20isolation-B91C1C?style=for-the-badge)](https://github.com/1InfinityDoesExist)
+
+**Observability**
+
+[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://prometheus.io)
+[![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)](https://grafana.com)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://opentelemetry.io)
+[![Elastic APM](https://img.shields.io/badge/Elastic%20APM-005571?style=for-the-badge&logo=elastic&logoColor=white)](https://www.elastic.co/apm)
+[![Micrometer](https://img.shields.io/badge/Micrometer-1D4ED8?style=for-the-badge)](https://micrometer.io)
+
+**Build, quality and delivery**
+
+![Platform](https://skillicons.dev/icons?i=docker,kubernetes,maven,jenkins,githubactions,git,linux&theme=dark)
+
+[![Helm](https://img.shields.io/badge/Helm%20%7C%20GitOps-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh)
 [![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com)
-[![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)](https://www.openapis.org)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI%20%2B%20Swagger-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)](https://www.openapis.org)
+[![JUnit 5](https://img.shields.io/badge/JUnit%205%20%7C%20Mockito%20%7C%20Testcontainers-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org)
+[![Quality gates](https://img.shields.io/badge/Spotless%20%7C%20Checkstyle%20%7C%20PMD%20%7C%20SpotBugs%20%7C%20Error%20Prone-4B5563?style=for-the-badge)](https://github.com/1InfinityDoesExist)
+[![Coverage](https://img.shields.io/badge/JaCoCo%20%7C%20PIT%20%7C%20ArchUnit-4B5563?style=for-the-badge)](https://github.com/1InfinityDoesExist)
+[![Supply chain](https://img.shields.io/badge/OWASP%20Dependency--Check%20%7C%20CycloneDX-4B5563?style=for-the-badge)](https://owasp.org/www-project-dependency-check/)
 
 </div>
 
