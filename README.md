@@ -140,19 +140,36 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 ## 📈 Proof of work
 
-**28,495 contributions** on GitHub since December 2017, including sustained daily commits to the private `gaiangroup` organisation where the platform described above is built. The code is private, so this is the public record of the work.
+**27,777 contributions since February 2020**, and **28,495 on GitHub since December 2017**, including sustained daily commits to the private `gaiangroup` organisation where the platform described above is built. The code is private, so this is the public record of the work.
+
+| Year | Contributions | Commits | Pull requests | Reviews |
+|---|---:|---:|---:|---:|
+| 2020 | 504 | 173 | 141 | 0 |
+| 2021 | 1,953 | 631 | 139 | 1 |
+| 2022 | 2,474 | 812 | 114 | 2 |
+| 2023 | 3,623 | 969 | 82 | 7 |
+| 2024 | 6,125 | 3,948 | 675 | 785 |
+| 2025 | 6,660 | 5,030 | 361 | 1,183 |
+| 2026 | 6,438 | 5,659 | 476 | 169 |
 
 <div align="center">
 
-<img src="assets/contributions-gaiangroup.png" alt="GitHub contribution graph showing a year of daily commits, with contributions to the gaiangroup organisation" width="92%" />
+<img src="assets/contributions-since-gaian.png" alt="GitHub contribution heatmap for each year from 2020 to 2026, including private gaiangroup organisation work" width="80%" />
 
-<sub>Contribution graph from my GitHub profile, including private organisation work (@gaiangroup).</sub>
+<sub>Every day of every year since joining, from my GitHub contribution data (private organisation work included).</sub>
 
 </div>
 
 ---
 
 ## 🏆 Achievements and education
+
+<div align="center">
+<img src="assets/certificate-of-appreciation-2022-11.png" alt="Certificate of Appreciation from the CEO, 2 November 2022" height="330" />
+<img src="assets/gem-award-2021-12.png" alt="GEM (Gaian's Emerging Model) Award, December 2021" height="330" />
+<img src="assets/gem-award-2021-01.png" alt="GEM (Gaian's Emerging Model) Award, January 2021" height="330" />
+<br/><sub>Certificate of Appreciation from the CEO (Nov 2022) · GEM Award (Dec 2021) · GEM Award (Jan 2021)</sub>
+</div>
 
 | | |
 |---|---|
