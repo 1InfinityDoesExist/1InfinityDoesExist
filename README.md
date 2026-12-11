@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Avinash%20Patel&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Senior%20Backend%20%26%20Data%20Platform%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Avinash Patel - Senior Backend and Data Platform Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Avinash%20Patel&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Senior%20Java%20Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Stream%20Processing&descAlignY=58&descSize=20&animation=fadeIn" alt="Avinash Patel - Senior Java Backend Engineer" />
 
 <div align="center">
 
@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/avinash-p-014)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelavinashbirgunj@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-avinash__patel-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/avinash_patel)
-[![Location](https://img.shields.io/badge/Bengaluru-India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/1InfinityDoesExist)
+[![Location](https://img.shields.io/badge/Hyderabad-India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/1InfinityDoesExist)
 [![Open to work](https://img.shields.io/badge/Open%20to-Senior%20Backend%20roles-8A2BE2?style=for-the-badge)](mailto:patelavinashbirgunj@gmail.com)
 
 </div>
@@ -127,13 +127,26 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 |---|---|---|
 | **Reliable async APIs** | Designed the operation flow on a **transactional outbox**: a command is stored with its event in one transaction and a relay publishes it to Kafka | No lost or duplicated work when a pod restarts mid-request |
 | **Kafka publishing** | Replaced blocking producer calls with one shared publish path and bounded waits | Worst-case blocking fell from **60 s to 3 s** |
-| **Cursor paging** | Built next and previous cursors with a stable sort tie-breaker across engines | Pages never skip or repeat a row while data changes |
+| **Cursor paging** | Replaced offset paging and a count over 4.8M MongoDB documents with HMAC-signed keyset cursors, plus a stable sort tie-breaker | A list API went from **45 s to 45-114 ms** (up to 1,000x) and pages never skip or repeat a row |
 | **Multi-tenant isolation** | Tenant-scoped primary keys on **six engines** plus a catalog of tenant datastores | One tenant can never read or overwrite another's data |
-| **Ingestion at scale** | File ingestion on **Flink**, with an auto-restore scheduler for failed, lost or stuck runs | Long jobs recover on their own instead of paging a human |
+| **Ingestion at scale** | Re-engineered the **Flink** ingestion job with a checkpointable source and idempotent writes, plus an auto-restore scheduler | From losing 525 rows per replay to **903,944 rows written exactly once** across 5 TaskManager kills |
 | **Many engines, one API** | Integrated MongoDB, TiDB, PostgreSQL, PostGIS, TimescaleDB, Neo4j, Redis, Elasticsearch, ClickHouse, InfluxDB, ChromaDB and BigQuery behind one contract, with per-engine query translation | Callers use one model and the platform picks the engine |
 | **Lakehouse tiers** | Moved cold data from MongoDB or TiDB into **Apache Hudi on MinIO object storage** (S3 API) in paged batches | Cheaper storage with the same query API |
 | **Release engineering** | Collapsed **30 repositories into 4** and ran **54 library releases** with a fixed order | Predictable releases and one place to look |
-| **Quality gates** | Spotless, Checkstyle, PMD, SpotBugs and coverage gates in every build | Defects are caught before review, not after deploy |
+| **Quality gates** | Zero-violation Checkstyle, PMD and SpotBugs gates in CI, **11,600 build warnings cut to 0**, 9,300+ unit tests and a 2,116-request live API suite | Defects are caught before review, not after deploy |
+| **AI-native data fabric** | Spring Boot services over relational, document, graph, vector, time-series and object stores, plus Content Service, IAM and payment integration; GraphRAG pipelines on Neo4j knowledge graphs | Applications query connected data and meaning, not just rows |
+
+---
+
+## 🏆 Achievements and education
+
+| | |
+|---|---|
+| 🏅 **Certificate of Appreciation from the CEO** | Recognised for going above and beyond at work, *November 2022* |
+| 🥇 **GEM (Gaian's Emerging Model) Award** | For continued commitment to innovation, *December 2021* |
+| 🥇 **GEM (Gaian's Emerging Model) Award** | For continued commitment to innovation, *January 2021* |
+| 🎓 **B.Tech in Information Technology** | Indian Institute of Information Technology, Allahabad, *2014 - 2018* |
+| 🚀 **Top committer** | Lead engineer and top committer across all 4 repositories of a multi-tenant data platform |
 
 ---
 
