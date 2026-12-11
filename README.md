@@ -32,7 +32,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 <td align="center"><h2>30 → 4</h2>repositories<br/>consolidated</td>
 <td align="center"><h2>60 s → 3 s</h2>worst-case Kafka<br/>blocking time</td>
 <td align="center"><h2>15 min</h2>live data<br/>evaluation run</td>
-<td align="center"><h2>6</h2>storage engines<br/>behind one API</td>
+<td align="center"><h2>13</h2>data engines<br/>behind one API</td>
 </tr>
 </table>
 
@@ -50,17 +50,28 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 ![Spring](https://skillicons.dev/icons?i=spring,kafka,rabbitmq,graphql&theme=dark)
 
-**Data and storage**
+**Databases and stores (13 engines integrated behind one platform API)**
 
-![Data](https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,neo4j,elasticsearch,oracle&theme=dark)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com)
+[![TiDB](https://img.shields.io/badge/TiDB-DC150B?style=for-the-badge)](https://www.pingcap.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net)
+[![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black)](https://www.timescale.com)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)](https://neo4j.com)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+[![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)](https://www.elastic.co)
+[![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)](https://clickhouse.com)
+[![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)](https://www.influxdata.com)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)](https://www.trychroma.com)
+[![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)](https://cloud.google.com/bigquery)
 
-**Big data**
+**Lakehouse, streaming and object storage**
 
 [![Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)](https://flink.apache.org)
 [![Hudi](https://img.shields.io/badge/Apache%20Hudi-1E88E5?style=for-the-badge)](https://hudi.apache.org)
 [![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://spark.apache.org)
 [![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)](https://min.io)
-[![TiDB](https://img.shields.io/badge/TiDB-DC150B?style=for-the-badge)](https://www.pingcap.com)
 
 **Platform and delivery**
 
@@ -83,7 +94,8 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 | **Cursor paging** | Built next and previous cursors with a stable sort tie-breaker across engines | Pages never skip or repeat a row while data changes |
 | **Multi-tenant isolation** | Tenant-scoped primary keys on **six engines** plus a catalog of tenant datastores | One tenant can never read or overwrite another's data |
 | **Ingestion at scale** | File ingestion on **Flink**, with an auto-restore scheduler for failed, lost or stuck runs | Long jobs recover on their own instead of paging a human |
-| **Lakehouse tiers** | Moved cold data from MongoDB or TiDB into **Apache Hudi on MinIO** in paged batches | Cheaper storage with the same query API |
+| **Many engines, one API** | Integrated MongoDB, TiDB, PostgreSQL, PostGIS, TimescaleDB, Neo4j, Redis, Elasticsearch, ClickHouse, InfluxDB, ChromaDB and BigQuery behind one contract, with per-engine query translation | Callers use one model and the platform picks the engine |
+| **Lakehouse tiers** | Moved cold data from MongoDB or TiDB into **Apache Hudi on MinIO object storage** (S3 API) in paged batches | Cheaper storage with the same query API |
 | **Release engineering** | Collapsed **30 repositories into 4** and ran **54 library releases** with a fixed order | Predictable releases and one place to look |
 | **Quality gates** | Spotless, Checkstyle, PMD, SpotBugs and coverage gates in every build | Defects are caught before review, not after deploy |
 
