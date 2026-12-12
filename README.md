@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/avinash-p-014)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelavinashbirgunj@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-avinash__patel-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/avinash_patel)
+[![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@patelavinashbirgunj)
 [![Location](https://img.shields.io/badge/Hyderabad-India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/1InfinityDoesExist)
 [![Open to work](https://img.shields.io/badge/Open%20to-Senior%20Backend%20roles-8A2BE2?style=for-the-badge)](mailto:patelavinashbirgunj@gmail.com)
 
@@ -209,7 +210,7 @@ The repositories are private. **Ask me and I will walk you through any of them.*
 
 ### 📫 Let's build something reliable together
 
-**[patelavinashbirgunj@gmail.com](mailto:patelavinashbirgunj@gmail.com)**  ·  [LinkedIn](https://linkedin.com/in/avinash-p-014)  ·  [LeetCode](https://www.leetcode.com/avinash_patel)  ·  [HackerRank](https://www.hackerrank.com/patel_1518)  ·  [GeeksforGeeks](https://auth.geeksforgeeks.org/user/infinitydoesexist)
+**[patelavinashbirgunj@gmail.com](mailto:patelavinashbirgunj@gmail.com)**  ·  [LinkedIn](https://linkedin.com/in/avinash-p-014)  ·  [LeetCode](https://www.leetcode.com/avinash_patel)  ·  [HackerRank](https://www.hackerrank.com/patel_1518)  ·  [GeeksforGeeks](https://auth.geeksforgeeks.org/user/infinitydoesexist)  ·  [Medium](https://medium.com/@patelavinashbirgunj)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
 
