@@ -161,23 +161,22 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 ## 📈 Proof of work
 
-**27,777 contributions since February 2020**, and **28,495 on GitHub since December 2017**, including sustained daily commits to the private `gaiangroup` organisation where the platform described above is built. The code is private, so this is the public record of the work.
+**27,453 contributions from 2021 to 2026**, and **28,495 on GitHub since December 2017**, including sustained daily commits to the private `gaiangroup` organisation where the platform described above is built. The code is private, so this is the public record of the work.
 
 | Year | Contributions | Commits | Pull requests | Reviews |
 |---|---:|---:|---:|---:|
-| 2020 | 504 | 173 | 141 | 0 |
-| 2021 | 1,953 | 631 | 139 | 1 |
-| 2022 | 2,474 | 812 | 114 | 2 |
-| 2023 | 3,623 | 969 | 82 | 7 |
+| 2021 | 1,957 | 631 | 139 | 1 |
+| 2022 | 2,475 | 812 | 114 | 2 |
+| 2023 | 3,624 | 969 | 82 | 7 |
 | 2024 | 6,125 | 3,948 | 675 | 785 |
 | 2025 | 6,660 | 5,030 | 361 | 1,183 |
-| 2026 | 6,438 | 5,659 | 476 | 169 |
+| 2026 | 6,612 | 5,659 | 476 | 169 |
 
 <div align="center">
 
-<img src="assets/contributions-since-gaian.png" alt="GitHub contribution heatmap for each year from 2020 to 2026, including private gaiangroup organisation work" width="80%" />
+<img src="assets/contributions-since-gaian.png" alt="GitHub contribution graph for each year from 2021 to 2026, each showing the gaiangroup organisation" width="80%" />
 
-<sub>Every day of every year since joining, from my GitHub contribution data (private organisation work included).</sub>
+<sub>The GitHub contribution graph for each year from 2021 to 2026, with the <code>@gaiangroup</code> organisation shown under each (private organisation work included).</sub>
 
 </div>
 
