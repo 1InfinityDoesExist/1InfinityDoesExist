@@ -1,15 +1,15 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Avinash%20Patel&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Senior%20Java%20Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Stream%20Processing&descAlignY=58&descSize=20&animation=fadeIn" alt="Avinash Patel - Senior Java Backend Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Avinash%20Patel&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Lead%20Java%20Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Data%20Platforms&descAlignY=58&descSize=20&animation=fadeIn" alt="Avinash Patel - Lead Java Backend Engineer" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=7.7%2B+years+building+Java+backends+that+run+in+production;Event-driven+systems%3A+Kafka%2C+outbox%2C+reliable+delivery;Data+platforms%3A+Flink%2C+Hudi%2C+MinIO%2C+multi-engine+stores;Tenant+isolation%2C+reliable+async+APIs%2C+calm+on-call)](https://github.com/1InfinityDoesExist)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=8+years+building+Java+backends+that+run+in+production;Event-driven+systems%3A+Kafka%2C+outbox%2C+reliable+delivery;Data+platforms%3A+Flink%2C+Hudi%2C+MinIO%2C+multi-engine+stores;Tenant+isolation%2C+reliable+async+APIs%2C+calm+on-call)](https://github.com/1InfinityDoesExist)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/avinash-p-014)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelavinashbirgunj@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-avinash__patel-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/avinash_patel)
 [![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@patelavinashbirgunj)
 [![Location](https://img.shields.io/badge/Hyderabad-India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/1InfinityDoesExist)
-[![Open to work](https://img.shields.io/badge/Open%20to-Senior%20Backend%20roles-8A2BE2?style=for-the-badge)](mailto:patelavinashbirgunj@gmail.com)
+[![Open to work](https://img.shields.io/badge/Open%20to-Lead%20and%20Senior%20Backend%20roles-8A2BE2?style=for-the-badge)](mailto:patelavinashbirgunj@gmail.com)
 
 </div>
 
@@ -24,7 +24,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 <table>
 <tr>
-<td width="25%" align="center"><h2>7.7+</h2>years of backend<br/>engineering</td>
+<td width="25%" align="center"><h2>8</h2>years of backend<br/>engineering</td>
 <td width="25%" align="center"><h2>90</h2>API operations<br/>across 47 handlers</td>
 <td width="25%" align="center"><h2>9,300+</h2>automated tests<br/>behind the platform</td>
 <td width="25%" align="center"><h2>54</h2>library releases<br/>shipped on a train</td>
@@ -35,7 +35,24 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 <td align="center"><h2>15 min</h2>live data<br/>evaluation run</td>
 <td align="center"><h2>13</h2>data engines<br/>behind one API</td>
 </tr>
+<tr>
+<td align="center"><h2>6</h2>engineers led<br/>across 4 repositories</td>
+<td align="center"><h2>45 s → 45-114 ms</h2>list API latency<br/>(cursor paging)</td>
+<td align="center"><h2>903,944</h2>rows written once<br/>across 5 worker crashes</td>
+<td align="center"><h2>Java 21</h2>on all four<br/>platform repositories</td>
+</tr>
 </table>
+
+---
+
+## 💼 Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| **Lead Member Technical Staff (LMTS-I)** | Mobius Networks, Hyderabad | Apr 2024 - Present |
+| **Member Technical Staff - I** | Gaian Solutions India, Hyderabad | Feb 2020 - Mar 2024 |
+| **Java Developer** | Kuliza Technologies, Bengaluru | Oct 2019 - Feb 2020 |
+| **Associate Member Technical Staff** | Vintellus Software India, Bengaluru | Oct 2018 - May 2019 |
 
 ---
 
@@ -126,6 +143,9 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 | Area | What I did | Why it matters |
 |---|---|---|
+| **Team leadership** | Built and scaled a six-engineer platform engineering team: architecture and code reviews, mentoring, turning requirements into independent tasks, and coordination with DevOps and dependent teams | Engineers own whole features, and reviews catch design problems early |
+| **API standards** | Set contract-first REST standards (typed models, central validation, consistent errors) and kept a 90-operation API backward compatible | One predictable API for every caller |
+| **Production readiness** | Led production-readiness reviews of distributed services and found critical failure scenarios in async processing, bulk writes and queries; drove root-cause fixes, retries and observability | Failures are found in review, not in production |
 | **Reliable async APIs** | Designed the operation flow on a **transactional outbox**: a command is stored with its event in one transaction and a relay publishes it to Kafka | No lost or duplicated work when a pod restarts mid-request |
 | **Kafka publishing** | Replaced blocking producer calls with one shared publish path and bounded waits | Worst-case blocking fell from **60 s to 3 s** |
 | **Cursor paging** | Replaced offset paging and a count over 4.8M MongoDB documents with HMAC-signed keyset cursors, plus a stable sort tie-breaker | A list API went from **45 s to 45-114 ms** (up to 1,000x) and pages never skip or repeat a row |
