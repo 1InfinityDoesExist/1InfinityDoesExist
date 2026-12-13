@@ -37,7 +37,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 </tr>
 <tr>
 <td align="center"><h2>6</h2>engineers led<br/>across 4 repositories</td>
-<td align="center"><h2>45 s → 45-114 ms</h2>list API latency<br/>(cursor paging)</td>
+<td align="center"><h2>45-114 ms</h2>list API latency,<br/>down from 45 s</td>
 <td align="center"><h2>903,944</h2>rows written once<br/>across 5 worker crashes</td>
 <td align="center"><h2>Java 21</h2>on all four<br/>platform repositories</td>
 </tr>
