@@ -102,6 +102,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 **Spring ecosystem and libraries**
 
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io)
+[![Spring AOP](https://img.shields.io/badge/Spring%20AOP-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://docs.spring.io/spring-framework/reference/core/aop.html)
 [![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/projects/spring-cloud)
 [![Resilience4j](https://img.shields.io/badge/Resilience4j-0ea5e9?style=for-the-badge)](https://resilience4j.readme.io)
 [![Quartz](https://img.shields.io/badge/Quartz%20%2B%20ShedLock-4B5563?style=for-the-badge)](https://www.quartz-scheduler.org)
