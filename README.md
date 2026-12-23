@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=8+years+building+Java+backends+that+run+in+production;Event-driven+systems%3A+Kafka%2C+outbox%2C+reliable+delivery;Data+platforms%3A+Flink%2C+Hudi%2C+MinIO%2C+multi-engine+stores;Tenant+isolation%2C+reliable+async+APIs%2C+calm+on-call)](https://github.com/1InfinityDoesExist)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=7.5%2B+years+building+Java+backends+that+run+in+production;Event-driven+systems%3A+Kafka%2C+outbox%2C+reliable+delivery;Data+platforms%3A+Flink%2C+Hudi%2C+MinIO%2C+multi-engine+stores;Tenant+isolation%2C+reliable+async+APIs%2C+calm+on-call)](https://github.com/1InfinityDoesExist)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/avinash-p-014)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelavinashbirgunj@gmail.com)
@@ -24,7 +24,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 <table>
 <tr>
-<td width="25%" align="center"><h2>8</h2>years of backend<br/>engineering</td>
+<td width="25%" align="center"><h2>7.5+</h2>years of backend<br/>engineering</td>
 <td width="25%" align="center"><h2>90</h2>API operations<br/>across 47 handlers</td>
 <td width="25%" align="center"><h2>9,300+</h2>automated tests<br/>behind the platform</td>
 <td width="25%" align="center"><h2>54</h2>library releases<br/>shipped on a train</td>
@@ -125,9 +125,9 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 
 **Build, quality and delivery**
 
-![Platform](https://skillicons.dev/icons?i=docker,kubernetes,maven,jenkins,githubactions,git,linux&theme=dark)
+![Platform](https://skillicons.dev/icons?i=docker,kubernetes,terraform,argocd,maven,jenkins,githubactions,git,linux&theme=dark)
 
-[![Helm](https://img.shields.io/badge/Helm%20%7C%20GitOps-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh)
+[![Helm](https://img.shields.io/badge/Helm%20%7C%20Terraform%20%7C%20Argo%20CD-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh)
 [![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI%20%2B%20Swagger-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)](https://www.openapis.org)
 [![JUnit 5](https://img.shields.io/badge/JUnit%205%20%7C%20Mockito%20%7C%20Testcontainers-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org)
@@ -155,7 +155,7 @@ Most of my recent work is on a multi-tenant data platform where I own the **asyn
 | **Lakehouse tiers** | Moved cold data from MongoDB or TiDB into **Apache Hudi on MinIO object storage** (S3 API) in paged batches | Cheaper storage with the same query API |
 | **Release engineering** | Collapsed **30 repositories into 4** and ran **54 library releases** with a fixed order | Predictable releases and one place to look |
 | **Quality gates** | Zero-violation Checkstyle, PMD and SpotBugs gates in CI, **11,600 build warnings cut to 0**, 9,300+ unit tests and a 2,116-request live API suite | Defects are caught before review, not after deploy |
-| **AI-native data fabric** | Spring Boot services over relational, document, graph, vector, time-series and object stores, plus Content Service, IAM and payment integration; GraphRAG pipelines on Neo4j knowledge graphs | Applications query connected data and meaning, not just rows |
+| **AI-native data fabric** | Spring Boot services over relational, document, graph, vector, time-series and object stores, plus Content Service, IAM and payment integration, and a Notification service that sends email, SMS and WhatsApp through Twilio and publishes to social media; GraphRAG pipelines on Neo4j knowledge graphs | Applications query connected data and meaning, not just rows |
 
 ---
 
